@@ -1,0 +1,14 @@
+{
+ "id": "food-se",
+ "country": "SE",
+ "langs": [
+  "sv"
+ ],
+ "name": "Livsmedelsverket",
+ "source": "Livsmedelsverket (Swedish Food Agency), Livsmedelsdatabasen",
+ "url": "https://www.livsmedelsverket.se/livsmedel-och-innehall/naringsamne/livsmedelsdatabasen",
+ "license": "CC BY 4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "credit": "Näringsvärden från Livsmedelsverkets livsmedelsdatabas (CC BY 4.0). Nutrient values from the Swedish Food Agency's food database (CC BY 4.0).",
+ "checked": "2026-12-09"
+}

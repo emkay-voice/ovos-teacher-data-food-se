@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-teacher-data-food-se"
+version = "0.1.0a1"
+description = "What is in the food – nutrients per 100 g from Livsmedelsverket (Sweden) – as a data package for Emkay's Cooking Teacher (ovos-teacher-core)."
+readme = "README.md"
+license = {text = "Apache-2.0 (code); data: CC BY 4.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "emkay", "teacher", "data", "food", "nutrition", "food-composition", "sweden"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+build = ["openpyxl"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-teacher-data-food-se"
+Source = "https://www.livsmedelsverket.se/livsmedel-och-innehall/naringsamne/livsmedelsdatabasen"
+Teacher = "https://github.com/emkay-voice/ovos-skill-cooking-teacher"
+
+[project.entry-points."ovos.teacher.data"]
+food-se = "ovos_teacher_data_food_se:DATA"
+
+[tool.setuptools]
+packages = ["ovos_teacher_data_food_se"]
+
+[tool.setuptools.package-data]
+ovos_teacher_data_food_se = ["meta.json", "data/*.json"]
