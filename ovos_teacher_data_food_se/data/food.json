@@ -969,6 +969,30 @@
     "calcium": 51.0
    }
   },
+  "milk_chocolate": {
+   "code": "2055",
+   "name": "Milk chocolate",
+   "per_100g": {
+    "zinc": 1.0,
+    "vitamin_d": 1.63,
+    "vitamin_c": 0.6,
+    "vitamin_b12": 0.44,
+    "vitamin_a": 60.2,
+    "sugar": 56.2,
+    "protein": 5.2,
+    "sodium": 98.0,
+    "magnesium": 64.0,
+    "potassium": 520.0,
+    "folate": 13.5,
+    "fibre": 3.0,
+    "iron": 4.5,
+    "fat": 30.8,
+    "energy_kj": 2240.0,
+    "energy_kcal": 535.0,
+    "carbohydrate": 58.1,
+    "calcium": 190.0
+   }
+  },
   "crisps": {
    "code": "1588",
    "name": "Potato crisps 25% fat",

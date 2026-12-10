@@ -25,7 +25,7 @@ FOODS = {
     "chicken": 1170, "fish": 1335, "egg": 1225, "beans": 3816, "lentils": 3822, "milk": 150,
     "cheese": 96, "yoghurt": 124, "butter": 29, "oil": 2189, "sweets": 1864, "cake": 1679,
     "fizzy_drink": 1829, "salmon": 1255, "beef": 3618, "peas": 374, "spinach": 4941, "kiwi": 565,
-    "blueberries": 555, "avocado": 320, "chocolate": 6907, "crisps": 1588, "orange_juice": 643,
+    "blueberries": 555, "avocado": 320, "chocolate": 6907, "milk_chocolate": 2055, "crisps": 1588, "orange_juice": 643,
     "honey": 1896, "liver_paste": 1474, "peanut_butter": 1559,
 }
 #: euroFIR code -> the teacher's nutrient (energy is split on its unit)
